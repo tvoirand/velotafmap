@@ -1,5 +1,7 @@
 # Velotafmap
 
+### This repository was migrated from GitHub to Codeberg, now at: https://codeberg.org/tvoirand/velotafmap.
+
 A script to draw maps and animations of my daily bike commuting activities,
 initially recorded with Strava.
 
